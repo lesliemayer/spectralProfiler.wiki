@@ -2,6 +2,8 @@
 
 ### This is the user document for using the QGIS plugin Spectral Profiler
 
+Running QGIS Desktop 2.18.7 
+
 ### Folder location of this plugin :
 C:\Users\lrmayer\.qgis2\python\plugins\SpectralProfiler
 
