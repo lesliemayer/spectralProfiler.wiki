@@ -11,6 +11,6 @@ Edit C:\OSGeo4W64\apps\Python27\Lib\site-packages\matplotlib\mpl-data\matplotlib
 2. Choose the PyQt4 bindings (backend.qt4 : PyQt4   )
 
 
-Add .cub raster data :
+### Add .cub raster data (to view moon surface) :
 QGIS > Layer > Add Layer > Raster Layer > choose a .cub file
 
