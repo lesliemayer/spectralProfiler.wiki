@@ -2,6 +2,9 @@
 
 ### This is the user document for using the QGIS plugin Spectral Profiler
 
+### Folder location of this plugin :
+
+
 ### To avoid tkinter error when plotting the sp data :
 Edit C:\OSGeo4W64\apps\Python27\Lib\site-packages\matplotlib\mpl-data\matplotlibrc
 1. Change the backend to Qt4Aagg (backend      : Qt4Agg)
