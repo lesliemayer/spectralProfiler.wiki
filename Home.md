@@ -9,3 +9,8 @@ C:\Users\lrmayer\.qgis2\python\plugins\SpectralProfiler
 Edit C:\OSGeo4W64\apps\Python27\Lib\site-packages\matplotlib\mpl-data\matplotlibrc
 1. Change the backend to Qt4Aagg (backend      : Qt4Agg)
 2. Choose the PyQt4 bindings (backend.qt4 : PyQt4   )
+
+
+Add .cub raster data :
+QGIS > Layer > Add Layer > Raster Layer > choose a .cub file
+
