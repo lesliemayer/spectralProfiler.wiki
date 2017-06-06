@@ -14,3 +14,10 @@ Edit C:\OSGeo4W64\apps\Python27\Lib\site-packages\matplotlib\mpl-data\matplotlib
 ### Add .cub raster data (to view moon surface) :
 QGIS > Layer > Add Layer > Raster Layer > choose a .cub file
 
+My .cub files are in :
+C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
+
+
+
+
+
