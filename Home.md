@@ -21,6 +21,9 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
 ### Plotting Instructions
 
+To set the continuum correction method :
+In dock widget > in Continuum Correction box > Left Click down arrow to change between Linear, Regression, Polynomial, None
+
 Change x-axis range :
 In Clipping box > User sliders to set "Lower Bound" and "Upper Bound" > "Plot Selected"
 
