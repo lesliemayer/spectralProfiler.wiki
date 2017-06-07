@@ -21,6 +21,10 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
 ### Plotting Instructions
 
+Change x-axis range :
+In Clipping box > User sliders to set "Lower Bound" and "Upper Bound" > "Plot Selected"
+
+
 To Plot Band Center :
 Left click on spectral line > Plot Band Center (in Spectral Characteristics box)
 
