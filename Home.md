@@ -19,6 +19,7 @@ QGIS > Layer > Add Layer > Raster Layer > choose a .cub file
 My .cub files are in :
 C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
+### Plotting Instructions
 
 To Plot Band Center :
 Right click on spectral line > Plot Band Center (in Spectral Characteristics box)
