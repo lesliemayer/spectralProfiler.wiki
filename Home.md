@@ -22,17 +22,19 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 ### Plotting Instructions
 
 To Plot Band Center :
-Right click on spectral line > Plot Band Center (in Spectral Characteristics box)
+Left click on spectral line > Plot Band Center (in Spectral Characteristics box)
 
 To Plot Band Minima :
-Right click on spectral line > Plot Band Minima (in Spectral Characteristics box)
+Left click on spectral line > Plot Band Minima (in Spectral Characteristics box)
 
 To Plot Band Area :
-Right click on spectral line > Plot Band Minima (in Spectral Characteristics box)
+Left click on spectral line > Plot Band Minima (in Spectral Characteristics box)
 
 To Plot Band Asymmetry :
-Right click on spectral line > Plot Band Asymmetry (in Spectral Characteristics box)
+Left click on spectral line > Plot Band Asymmetry (in Spectral Characteristics box)\
 
+To Offset a spectral line :
+In Plot Options Box,  set the Offset > Right click on spectral line > Move Spectra
 
 
 
