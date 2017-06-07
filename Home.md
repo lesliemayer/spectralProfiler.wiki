@@ -20,6 +20,19 @@ My .cub files are in :
 C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
 
+To Plot Band Center :
+Right click on spectral line > Plot Band Center (in Spectral Characteristics box)
+
+To Plot Band Minima :
+Right click on spectral line > Plot Band Minima (in Spectral Characteristics box)
+
+To Plot Band Area :
+Right click on spectral line > Plot Band Minima (in Spectral Characteristics box)
+
+To Plot Band Asymmetry :
+Right click on spectral line > Plot Band Asymmetry (in Spectral Characteristics box)
+
+
 
 
 
