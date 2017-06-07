@@ -43,6 +43,7 @@ Left click on spectral line > Plot Band Asymmetry (in Spectral Characteristics b
 To Offset a spectral line :
 In Plot Options Box,  set the Offset > Right click on spectral line > Move Spectra
 
-
+Smooth the spectra :
+In the Spectral Smoothing plotting box, set the smoother to Gaussian or Box Filter > set the Window Size> Right click on spectral line > Add Smoothed Spectra 
 
 
