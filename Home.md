@@ -6,8 +6,8 @@ Running with QGIS Desktop 2.18.7
 
 ### Must have pandas library installed in the OSGEO4W window
 (SpectralProfiler needs this to run)
-> Run OSGeo4W shell as administrator
-> pip install pandas
+ Run OSGeo4W shell as administrator
+ pip install pandas
 
 ### Folder location of this plugin :
 C:\Users\lrmayer\.qgis2\python\plugins\SpectralProfiler
