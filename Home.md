@@ -29,11 +29,14 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
 ### Plotting Instructions
 
-To set the continuum correction method :
-In dock widget > in Continuum Correction box > Left Click down arrow to change between Linear, Regression, Polynomial, None
+To See the Spectral Profiler Dock Widget :+1: 
+Click icon on plugin line that looks like a tiny line graph
 
+To Choose What Data to Plot :+1: 
+Click icon on plugin line that looks like a star > Choose a file > Zoom to Layer (if needed) > Select 1 circle > click "Plot Selected" button
 
 To Get Band Area Ratio :
+Plot Selected >  Band Area Ratio value in the dock widget will display the value
 
 
 
