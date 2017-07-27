@@ -29,10 +29,10 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 
 ### Plotting Instructions
 
-To See the Spectral Profiler Dock Widget :+1: 
+To See the Spectral Profiler Dock Widget :
 Click icon on plugin line that looks like a tiny line graph
 
-To Choose What Data to Plot :+1: 
+To Choose What Data to Plot :
 Click icon on plugin line that looks like a star > Choose a file > Zoom to Layer (if needed) > Select 1 circle > click "Plot Selected" button
 
 To Get Band Area Ratio :
