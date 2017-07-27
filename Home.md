@@ -32,26 +32,9 @@ C:\Users\lrmayer\Documents\Mayer\QGIS_Plugin\SpectraViewerSampleData\mi\*.cub
 To set the continuum correction method :
 In dock widget > in Continuum Correction box > Left Click down arrow to change between Linear, Regression, Polynomial, None
 
-Change x-axis range :
-In Clipping box > User sliders to set "Lower Bound" and "Upper Bound" > "Plot Selected"
+
+To Get Band Area Ratio :
 
 
-To Plot Band Center :
-Left click on spectral line > Plot Band Center (in Spectral Characteristics box)
-
-To Plot Band Minima :
-Left click on spectral line > Plot Band Minima (in Spectral Characteristics box)
-
-To Plot Band Area :
-Left click on spectral line > Plot Band Minima (in Spectral Characteristics box)
-
-To Plot Band Asymmetry :
-Left click on spectral line > Plot Band Asymmetry (in Spectral Characteristics box)\
-
-To Offset a spectral line :
-In Plot Options Box,  set the Offset > Right click on spectral line > Move Spectra
-
-Smooth the spectra :
-In the Spectral Smoothing plotting box, set the smoother to Gaussian or Box Filter > set the Window Size> Right click on spectral line > Add Smoothed Spectra 
 
 
