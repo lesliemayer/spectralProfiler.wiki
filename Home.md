@@ -39,5 +39,9 @@ To Get Band Area Ratio :
 Plot Selected >  Band Area Ratio value in the dock widget will display the value
 
 
+***
+
+Make sure python window is open else will get error when running!!!!!
+
 
 
