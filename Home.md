@@ -13,7 +13,7 @@ if don't have pip :
 > python -m install pandas
 
 ### Folder location of this plugin :
-C:\Users\lrmayer\.qgis2\python\plugins\SpectralProfiler
+C:\Users\YourUserName\\.qgis2\python\plugins\SpectralProfiler
 
 ### To avoid tkinter error when plotting the sp data :
 Edit C:\OSGeo4W64\apps\Python27\Lib\site-packages\matplotlib\mpl-data\matplotlibrc
