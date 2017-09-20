@@ -1,4 +1,4 @@
-# Welcome to the LRMSpectralProfiler wiki!
+# Welcome to the Spectral Profiler wiki!
 
 ### This is the user document for using the QGIS plugin Spectral Profiler
 
