@@ -1,4 +1,4 @@
-# Welcome to the Spectral Profiler wiki!
+# Welcome to the Spectral Profiler wiki! This QGIS plugin reads in lunar spectral data, displays the locations on a map, plots the selected spectral data, and compares the band 1 vs band 2 area under the curve.
 
 ### This is the user document for using the QGIS plugin Spectral Profiler
 
